@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#176b45">
+  <title>Ethiopian Calendar | Ermias Amsalu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">🇪🇹</span><div><strong>የኢትዮጵያ ቀን መቁጠሪያ</strong><small>ETHIOPIAN CALENDAR · 13 MONTHS</small></div></div>
+    <button id="themeBtn" class="icon-btn" aria-label="Toggle dark mode">☾</button>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <div>
+        <p class="eyebrow">WELCOME</p>
+        <h1>Ethiopian Calendar</h1>
+        <p class="subtitle">Your Ethiopian dates, holidays and personal plans — all in one place.</p>
+      </div>
+      <div class="today-card">
+        <span>Today's Ethiopian date</span>
+        <strong id="todayDate">Loading…</strong>
+        <small id="todayGregorian"></small>
+      </div>
+    </section>
+
+    <section class="calendar-card">
+      <div class="calendar-toolbar">
+        <button id="prevBtn" class="nav-btn" aria-label="Previous month">‹</button>
+        <div class="month-heading">
+          <h2 id="monthTitle">Meskerem</h2>
+          <span id="yearTitle"></span>
+        </div>
+        <button id="nextBtn" class="nav-btn" aria-label="Next month">›</button>
+        <button id="todayBtn" class="today-btn">Go to today</button>
+      </div>
+
+      <div class="month-select-row">
+        <label for="monthSelect">Go to month</label>
+        <select id="monthSelect"></select>
+      </div>
+
+      <div class="weekdays">
+        <span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+      </div>
+      <div id="calendarGrid" class="calendar-grid"></div>
+      <p class="calendar-hint">Tap a date to view its details or add a personal event.</p>
+      <div class="legend">
+        <span><i class="dot today-dot"></i> Today</span>
+        <span><i class="dot holiday-dot"></i> Holiday</span>
+        <span><i class="dot event-dot"></i> Your event</span>
+      </div>
+    </section>
+
+    <section class="details-grid">
+      <article class="panel selected-panel">
+        <div class="panel-heading"><div><p class="eyebrow">SELECTED DAY</p><h3 id="selectedTitle">Choose a date</h3></div><span class="calendar-emoji">📅</span></div>
+        <p id="selectedGregorian" class="muted">Tap any calendar date to see details.</p>
+        <div id="selectedHoliday" class="holiday-label"></div>
+        <hr>
+        <h4>Events for this day</h4>
+        <ul id="eventList" class="event-list"><li class="muted">No events yet.</li></ul>
+      </article>
+
+      <article class="panel">
+        <p class="eyebrow">PERSONAL PLANNER</p>
+        <h3>Add an event</h3>
+        <form id="eventForm">
+          <label for="eventTitle">Event name</label>
+          <input id="eventTitle" type="text" placeholder="e.g. Study for exam" maxlength="70" required>
+          <label for="eventDate">Ethiopian date</label>
+          <input id="eventDate" type="text" readonly>
+          <button class="primary-btn" type="submit">＋ Save event</button>
+        </form>
+        <p class="tiny muted">Events are saved in this browser on this device.</p>
+      </article>
+    </section>
+
+    <section class="months-panel panel">
+      <p class="eyebrow">THE ETHIOPIAN YEAR</p>
+      <h3>13 months of the year</h3>
+      <div id="monthChips" class="month-chips"></div>
+    </section>
+
+    <footer>
+      <p><strong>Developed by Ermias Amsalu</strong></p>
+      <p>University of Gondar · Student ID: 01751</p>
+      <small>Built with HTML, CSS and JavaScript</small>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
